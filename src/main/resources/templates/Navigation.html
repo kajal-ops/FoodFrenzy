@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<body>
+
+<nav th:fragment="navbar">
+
+    <img th:src="@{/images/logo.png}" alt="Logo" class="logo">
+
+    <ul>
+        <li><a th:href="@{/home}">Home</a></li>
+        <li><a th:href="@{/products}">Products</a></li>
+        <li><a th:href="@{/location}">Locate Us</a></li>
+        <li><a th:href="@{/about}">About Us</a></li>
+        <li><a th:href="@{/login}">Log In</a></li>
+    </ul>
+
+</nav>
+
+</body>
+</html>

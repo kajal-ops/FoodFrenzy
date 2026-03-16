@@ -1,0 +1,132 @@
+@charset "UTF-8";
+
+/* Page Style */
+body{
+font-family: Arial, sans-serif;
+background-color: #101010;
+color: white;
+margin: 0;
+padding: 0;
+}
+
+/* Main Container */
+#main-container{
+display: flex;
+justify-content: center;
+padding: 20px;
+}
+
+/* Product Grid */
+#biryani{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+gap: 20px;
+width: 100%;
+max-width: 1200px;
+margin: auto;
+padding: 20px;
+background-color: #2c2c2c;
+border-radius: 10px;
+}
+
+/* Card */
+.item-card{
+background-color: #333;
+padding: 15px;
+border-radius: 8px;
+text-align: center;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+cursor: pointer;
+}
+
+.item-card:hover{
+transform: translateY(-5px);
+box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Top icons */
+.card-top{
+display: flex;
+justify-content: space-between;
+margin-bottom: 10px;
+}
+
+/* Rating */
+.rating{
+padding: 5px;
+color: gold;
+font-size: 14px;
+}
+
+/* Heart Icon */
+.fa-heart-o{
+padding: 6px;
+background-color: #555;
+border-radius: 50%;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+.fa-heart-o:hover{
+background-color: crimson;
+}
+
+/* Product Image */
+.item-card img{
+width: 120px;
+height: 120px;
+border-radius: 50%;
+margin: 10px auto;
+display: block;
+object-fit: cover;
+transition: transform 0.3s;
+}
+
+.item-card img:hover{
+transform: scale(1.1);
+}
+
+/* Product Name */
+.item-name{
+margin: 5px 0;
+font-weight: 600;
+color: #ddd;
+font-size: 1.1rem;
+}
+
+/* Price */
+.item-price{
+color: #ccc;
+font-size: 1rem;
+margin-bottom: 10px;
+}
+
+/* Buy Button */
+.buy-btn{
+display: inline-block;
+padding: 10px 20px;
+background-color: crimson;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+transition: background-color 0.3s ease;
+}
+
+.buy-btn:hover{
+background-color: #218838;
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+
+#biryani{
+grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+gap: 15px;
+}
+
+.item-card{
+padding: 10px;
+}
+
+}

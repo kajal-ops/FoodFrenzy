@@ -1,0 +1,65 @@
+@charset "ISO-8859-1";
+
+body {
+	background-color: white;
+	background-size: inherit;
+	background-repeat: round;
+}
+
+div {
+	background-color: white;
+	margin-top: 10px;
+	padding-bottom: 20px;
+	padding-top: 20px;
+}
+
+table {
+	width: 700px;
+	padding: 5px;
+	border: none;
+	box-shadow: 5px 5px 10px yellow;
+	margin-bottom: 40px;
+}
+
+td {
+	padding: 10px;
+	font-size: 18px;
+	font-weight: bold;
+	color: black;
+}
+
+th {
+	padding: 12px;
+	background-color: yellow;
+	color: black;
+}
+
+h2 {
+	color: black;
+	padding: 20px;
+}
+
+.btns {
+	border: 1px solid yellow;
+	padding: 8px;
+	background-color: yellow;
+	text-decoration: none;
+	font-family: sans-serif;
+	font-weight: bold;
+	color: black;
+}
+
+.btns:hover {
+	background-color: orange;
+	transition: 0.5s;
+}
+
+.back {
+	width: max-content;
+	color: black;
+	text-decoration: none;
+	border: 1px solid yellow;
+	padding: 10px;
+	background-color: yellow;
+	position: fixed;
+}

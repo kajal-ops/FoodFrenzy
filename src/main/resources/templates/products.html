@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodFrenzy</title>
+
+    <link rel="icon" type="image/x-icon" th:href="@{/Images/logo.png}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/Navigation.css}">
+    <link rel="stylesheet" th:href="@{/css/Products.css}">
+
+</head>
+
+<body>
+
+<nav th:replace="~{Navigation :: navbar}"></nav>
+
+<div id="main-container">
+    <div id="biryani">
+
+
+        <!-- Paneer Butter -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/paneer-butter-masala.jpg}" alt="Paneer Butter">
+
+            <p class="item-name">Paneer Butter</p>
+            <p class="item-price">Price: Rs 290</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Laccha Paratha -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/Laccha-Paratha.jpg}" alt="Laccha Paratha">
+
+            <p class="item-name">Laccha Paratha</p>
+            <p class="item-price">Price: Rs 30</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Chilli Potato -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/Honey-Chilli-Potato.jpg}" alt="Chilli Potato">
+
+            <p class="item-name">Chilli Potato</p>
+            <p class="item-price">Price: Rs 150</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Chola Bhatura -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/chola-bhatura.jpg}" alt="Chola Bhatura">
+
+            <p class="item-name">Chola Bhatura</p>
+            <p class="item-price">Price: Rs 180</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Gulab Jamun -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/Gulab Jamun.jpg}" alt="Gulab Jamun">
+
+            <p class="item-name">Gulab Jamun</p>
+            <p class="item-price">Price: Rs 50</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Chowmein -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/chowmein.jpg}" alt="Chowmein">
+
+            <p class="item-name">Chowmein</p>
+            <p class="item-price">Price: Rs 150</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+        <!-- Paneer Do Pyaza -->
+
+        <div class="item-card">
+
+            <div class="card-top">
+                <i class="fa fa-star rating">5.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+
+            <img th:src="@{/Images/paneer-do-pyaza.jpg}" alt="Paneer Do Pyaza">
+
+            <p class="item-name">Paneer Do Pyaza</p>
+            <p class="item-price">Price: Rs 270</p>
+
+            <a href="/login" class="buy-btn">Buy Now</a>
+
+        </div>
+
+
+
+    </div>
+</div>
+
+
+
+<script>
+
+    const buttons = document.querySelectorAll(".buy-btn");
+
+    buttons.forEach(button => {
+
+    button.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    alert("Please Login as a User to buy Products");
+
+    });
+
+    });
+
+</script>
+
+
+</body>
+</html>
